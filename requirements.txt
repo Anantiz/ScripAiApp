@@ -1,0 +1,15 @@
+# Apis
+anthropic
+mistralai
+
+# others
+bs4
+dotenv
+datetime
+
+# Server
+asgiref
+fastapi
+httpx
+uvicorn
+pydantic
